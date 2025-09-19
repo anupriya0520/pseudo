@@ -1,0 +1,33 @@
+
+.chessboard{
+    display: flex;
+    flex-direction: column;
+    width: 640px;
+    
+    border: 5px solid black;
+    margin: 50px auto;
+}
+.row{
+    display: flex;
+    width: 100%;
+}
+.square{
+    width: 80px;
+    height: 80px;
+    /* border: 2px solid blue; */
+}
+.light{
+    background-color: #f0d9b5;
+}
+.light:hover{
+    background-color: violet;
+}
+.dark{
+    background-color: #b58863;
+}
+.dark:hover{
+    background-color: pink;
+}
+img{
+    padding: 10px;
+}
